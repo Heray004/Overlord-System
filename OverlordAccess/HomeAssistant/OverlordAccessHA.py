@@ -5,8 +5,9 @@ import json
 class OverlordAccessHA:
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
-        self.broker_ha2pc = "192.168.0.11"
+        self.broker_ha2pc = "192.168.0.12"
         self.client_ha2pc = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
+        self.client_ha2pc.username_pw_set("terminal", "Heray7!7Heray")
         self.client_ha2pc.on_connect = self.on_connect
         self.client_ha2pc.on_message = self.on_message
         with open(r"OverlordAccess/HomeAssistant/config.json", 'r') as config_json:

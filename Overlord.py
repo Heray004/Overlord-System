@@ -1,26 +1,32 @@
-from Base.Recognition import Recognition, Thread
+from Base.Recognition import Recognition
+from OverlordControl.MQTT.mqtt_data import username, pwd, broker
 from time import sleep
+import paho.mqtt.client as mqtt
 
 
 class Overlord(Recognition):
     def __init__(self, **kwargs):
+        self.OverLordServer = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
+        self.OverLordServer.username_pw_set(username, pwd)
+        self.OverLordServer.on_connect = self.on_connect
+        self.OverLordServer.on_message = self.on_message
+        self.OverLordServer.connect(broker, 1883, 60)
         super().__init__(**kwargs)
         self.last_id = 0
+        print("Overlord System готов к работе")
+        self.OverLordServer.loop_forever()
 
-    def cycle(self):
+    def on_connect(self, client, userdata, flags, rc, properties=None):
+        self.OverLordServer.subscribe("Overlord/main")
 
-            while True:
-                data = self.get_voice()
-                if data and data[0][2] == "fifine":
-                    self.model_recognition(data[0][3])
-                    self.executed(voice_id=data[0][0])
-                    self.last_id = data[0][0]
-                elif data and data[0][2] != "fifine":
-                    print(data)
-                    self.deny(voice_id=data[0][0])
-                sleep(0.1)
+    def on_message(self, client, userdata, msg):
+        data = str(msg.payload.decode("utf-8"))
+        data = data.split("|")
+        "datetime|mic|text"
+        if data:
+            print(f"{data[0]} {data[1]} >>> {data[2]}")
+            print(self.model_recognition(data), "\n")
 
 
 if __name__ == "__main__":
     Over = Overlord()
-    Over.cycle()

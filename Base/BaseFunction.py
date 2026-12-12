@@ -41,12 +41,12 @@ class BaseFunction:
         raise OSError
 
     def restart_PC(self, **kwargs):
-        system('shutdown /r /t 0')
-        EXIT(7)
+        system('shutdown /r /t 3')
+        #EXIT(7)
 
     def off_PC(self, **kwargs):
-        system('shutdown /s /t 0')
-        EXIT(7)
+        system('shutdown /s /t 3')
+        #EXIT(7)
 
     def another(self, **kwargs):
         pass

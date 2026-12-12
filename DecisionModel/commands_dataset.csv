@@ -27,7 +27,7 @@ text,intent,args
 обер пиши,insert_request,"{}"
 овер пиши,insert_request,"{}"
 лорд пиши,insert_request,"{}"
-оверлорд пиши,insert_request,"{}"
+обер пиши,insert_request,"{}"
 найти в ютюбе,search_youtube,"{}"
 найди в ютьюбе,search_youtube,"{}"
 найди в ютубе,search_youtube,"{}"
