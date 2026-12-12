@@ -1,0 +1,12 @@
+name: "OverLordServer"
+version: "0.1.0"
+slug: OverLordServer
+description: "OverLordServer"
+arch:
+  - amd64
+  - aarch64
+init: false
+startup: application
+boot: auto
+services:
+  - mqtt:need

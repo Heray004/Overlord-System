@@ -1,5 +1,5 @@
 import paho.mqtt.client as mqtt
-from OverlordControl.MQTT.mqtt_data import username, pwd, broker
+from OverLordServer.app.OverlordControl.MQTT.mqtt_data import username, pwd, broker
 
 
 class OverlordControlZigbee:

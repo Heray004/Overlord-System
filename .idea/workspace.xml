@@ -5,8 +5,29 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="05f62c80-d500-48d9-83f2-32a7c0a83529" name="Changes" comment="Overlord System v2.1">
+      <change afterPath="$PROJECT_DIR$/OverLordServer/App/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OverLordServer/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repository.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AssistentEys/Handpose Tutorial.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/AssistentEys/Handpose Tutorial.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AssistentEys/Video_Test.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/AssistentEys/Video_Test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Base/BaseFunction.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/Base/BaseFunction.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Base/DatabaseWR.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/Base/DatabaseWR.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Base/Recognition.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/Base/Recognition.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Base/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/Base/test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DecisionModel/Overlord_model_v0.1.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/DecisionModel/Overlord_model_v0.1.pkl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DecisionModel/commands_dataset.csv" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/DecisionModel/commands_dataset.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DecisionModel/create_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/DecisionModel/create_model.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Overlord.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/Overlord.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverlordAccess/HomeAssistant/OverlordAccessHA.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/OverlordAccess/HomeAssistant/OverlordAccessHA.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverlordAccess/HomeAssistant/config.json" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/OverlordAccess/HomeAssistant/config.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverlordControl/Legacy/Arduino/ArduinoGlove.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/OverlordControl/Legacy/Arduino/ArduinoGlove.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverlordControl/Legacy/Arduino/OverlordControlIRArduino.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/OverlordControl/Legacy/Arduino/OverlordControlIRArduino.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverlordControl/MQTT/OverlordControlIR.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/OverlordControl/MQTT/OverlordControlIR.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverlordControl/MQTT/OverlordControlZigbee.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/OverlordControl/MQTT/OverlordControlZigbee.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverlordControl/MQTT/mqtt_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/OverlordControl/MQTT/mqtt_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/App/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,29 +62,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Storage/PythonW/Diplom&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "D:/Storage/PythonW/OverlordSystem",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Storage\PythonW\OverlordSystem" />
       <recent name="D:\Storage\PythonW\OverlordSystem\Voice" />
       <recent name="C:\Users\renk_helmn90\Desktop\PythonW\OverlordSystem\OverlordControl\MQTT" />
       <recent name="C:\Users\renk_helmn90\Desktop\PythonW\OverlordSystem\Ui" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Storage\PythonW\OverlordSystem\OverLordServer\App" />
+      <recent name="D:\Storage\PythonW\OverlordSystem\OverLordServer" />
       <recent name="D:\Storage\PythonW\OverlordSystem\VoiceRec" />
       <recent name="D:\Storage\PythonW\OverlordSystem" />
       <recent name="D:\Storage\PythonW\OverlordSystem\Voice" />
-      <recent name="C:\Users\renk_helmn90\Desktop\PythonW\OverlordSystem\OverlordControl\MQTT" />
-      <recent name="C:\Users\renk_helmn90\Desktop\PythonW\OverlordSystem\OverlordControl\Legacy" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.Overlord">
+  <component name="RunManager" selected="Python.main">
     <configuration name="DatabaseWR" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="OverlordSystem" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -97,7 +119,7 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Overlord.py" />
+      <option name="SCRIPT_NAME" value="D:\Storage\PythonW\OverlordSystem\OverLordServer\App\Overlord.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -127,27 +149,6 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Voice" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="OverlordSystem" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Voice" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="D:\Storage\PythonW\OverlordSystem\Voice.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="create_model" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="OverlordSystem" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -169,13 +170,34 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="OverlordSystem" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/OverLordServer" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="D:\Storage\PythonW\OverlordSystem\OverLordServer\App\main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.main" />
         <item itemvalue="Python.Overlord" />
         <item itemvalue="Python.create_model" />
         <item itemvalue="Python.DatabaseWR" />
         <item itemvalue="Python.Voice (1)" />
-        <item itemvalue="Python.Voice" />
       </list>
     </recent_temporary>
   </component>
@@ -457,7 +479,14 @@
       <option name="project" value="LOCAL" />
       <updated>1797046353594</updated>
     </task>
-    <option name="localTasksCounter" value="39" />
+    <task id="LOCAL-00039" summary="Overlord System v2.1">
+      <created>1797047576196</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1797047576197</updated>
+    </task>
+    <option name="localTasksCounter" value="40" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -465,7 +494,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -478,6 +519,11 @@
               <RecentGroup>
                 <option name="FILTER_VALUES">
                   <option value="origin/main" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="HEAD" />
                 </option>
               </RecentGroup>
               <RecentGroup>

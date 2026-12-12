@@ -2,10 +2,10 @@ import pickle
 import numpy as np
 # from threading import Thread
 # -------------------------------------------
-from Base.BaseFunction import BaseFunction
+from OverLordServer.app.Base.BaseFunction import BaseFunction
 # from Base.DatabaseWR import DatabaseWR
-from OverlordControl.MQTT.OverlordControlIR import OverlordControlIR
-from OverlordControl.MQTT.OverlordControlZigbee import OverlordControlZigbee
+from OverLordServer.app.OverlordControl.MQTT.OverlordControlIR import OverlordControlIR
+from OverLordServer.app.OverlordControl.MQTT.OverlordControlZigbee import OverlordControlZigbee
 # from OverlordAccess.HomeAssistant.OverlordAccessHA import OverlordAccessHA
 # -------------------------------------------
 
