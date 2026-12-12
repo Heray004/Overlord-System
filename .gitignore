@@ -4,6 +4,4 @@
 /tests/
 /OverLordServer/app/OverlordControl/MQTT/mqtt_data.py
 /venv/
-/OverLordServer/app/tests/chernovik.py
-/OverLordServer/app/tests/test1.py
-/OverLordServer/app/tests/test2.py
+/OverLordServer/app/tests/
