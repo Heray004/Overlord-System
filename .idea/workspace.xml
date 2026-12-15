@@ -5,33 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="05f62c80-d500-48d9-83f2-32a7c0a83529" name="Changes" comment="Overlord System v2.1">
-      <change afterPath="$PROJECT_DIR$/OverLordServer/.dockerignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/AssistentEys/Handpose Tutorial.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Future/AssistentEys/Handpose Tutorial.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/AssistentEys/Video_Test.py" beforeDir="false" afterPath="$PROJECT_DIR$/Future/AssistentEys/Video_Test.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/Base/BaseFunction.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/Base/BaseFunction.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/Base/DatabaseWR.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordControl/Legacy/DatabaseWR.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/Base/Recognition.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/Base/Recognition.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/Base/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/Base/test.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/DecisionModel/Overlord_model_v0.1.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/Overlord_model_v0.1.pkl" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/DecisionModel/commands_dataset.csv" beforeDir="false" afterPath="$PROJECT_DIR$/ModelCreate/DecisionModel/commands_dataset.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/DecisionModel/create_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/ModelCreate/DecisionModel/create_model.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/Overlord.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/Overlord.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/OverlordAccess/HomeAssistant/OverlordAccessHA.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordAccess/HomeAssistant/OverlordAccessHA.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/OverlordAccess/HomeAssistant/config.json" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordAccess/HomeAssistant/config.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/OverlordControl/Legacy/Arduino/ArduinoGlove.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordControl/Legacy/Arduino/ArduinoGlove.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/OverlordControl/Legacy/Arduino/OverlordControlIRArduino.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordControl/Legacy/Arduino/OverlordControlIRArduino.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/OverlordControl/MQTT/OverlordControlIR.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordControl/MQTT/OverlordControlIR.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/OverlordControl/MQTT/OverlordControlZigbee.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordControl/MQTT/OverlordControlZigbee.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/OverlordControl/MQTT/mqtt_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/OverlordControl/MQTT/mqtt_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/app/requirements.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OverLordServer/run.sh" beforeDir="false" afterPath="$PROJECT_DIR$/OverLordServer/run.sh" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/repository.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/repository.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -83,9 +57,9 @@
       <recent name="C:\Users\renk_helmn90\Desktop\PythonW\OverlordSystem\Ui" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Storage\PythonW\OverlordSystem" />
       <recent name="D:\Storage\PythonW\OverlordSystem\OverLordServer\OverlordControl\Legacy" />
       <recent name="D:\Storage\PythonW\OverlordSystem\OverLordServer" />
-      <recent name="D:\Storage\PythonW\OverlordSystem" />
       <recent name="D:\Storage\PythonW\OverlordSystem\Future" />
       <recent name="D:\Storage\PythonW\OverlordSystem\ModelCreate" />
     </key>
@@ -554,7 +528,14 @@
       <option name="project" value="LOCAL" />
       <updated>1797053360299</updated>
     </task>
-    <option name="localTasksCounter" value="46" />
+    <task id="LOCAL-00046" summary="Overlord System v2.1">
+      <created>1797302222866</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1797302222866</updated>
+    </task>
+    <option name="localTasksCounter" value="47" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
