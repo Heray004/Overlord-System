@@ -7,7 +7,8 @@ RUN python3 -m venv --system-site-packages /venv \
  && /venv/bin/pip install --no-cache-dir -r /app/requirements.txt
 
 COPY . /app
-COPY run.sh /
-RUN chmod a+x /run.sh
+WORKDIR /app
+RUN chmod a+x /app/run.sh
+
 
 CMD [ "/run.sh" ]
