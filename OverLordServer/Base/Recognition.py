@@ -13,7 +13,7 @@ from OverlordControl.MQTT.OverlordControlZigbee import OverlordControlZigbee
 
 class Recognition(OverlordControlIR, OverlordControlZigbee):  # OverlordAccessHA, DatabaseWR, BaseFunction
     def __init__(self, **kwargs):
-        with open(r"Overlord_model_v0.1.pkl", "rb") as model_file:
+        with open(r"Base\Overlord_model_v0.1.pkl", "rb") as model_file:
             self.model_pipeline = pickle.load(model_file)
             print("Модель распознавания Overlord готова к работе")
         super().__init__(**kwargs)
