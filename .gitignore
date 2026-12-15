@@ -1,7 +1,9 @@
 /.idea/
 .gitrun.shignore
-/OverLordServer/app/Base/Sql_data.py
+/OverLordServer/Base/Sql_data.py
 /tests/
-/OverLordServer/app/OverlordControl/MQTT/mqtt_data.py
+/OverLordServer/OverlordControl/MQTT/mqtt_data.py
 /venv/
 /OverLordServer/app/tests/
+/OverLordServer/tests/
+/OverLordServer/.idea/

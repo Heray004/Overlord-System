@@ -10,19 +10,24 @@ class Overlord(Recognition):
         self.OverLordServer.username_pw_set(username, pwd)
         self.OverLordServer.on_connect = self.on_connect
         self.OverLordServer.on_message = self.on_message
+        self.OverLordServer.will_set("Overlord/alive", "offline", qos=1, retain=True)
         self.OverLordServer.connect(broker, 1883, 60)
         super().__init__(**kwargs)
         self.last_id = 0
         print("Overlord System готов к работе")
-        self.OverLordServer.loop_forever()
+        try:
+            self.OverLordServer.loop_forever()
+        finally:
+            self.OverLordServer.publish("Overlord/alive", "offline", qos=1, retain=True).wait_for_publish()
+            self.OverLordServer.disconnect()
 
     def on_connect(self, client, userdata, flags, rc, properties=None):
         self.OverLordServer.subscribe("Overlord/main")
+        self.OverLordServer.publish("Overlord/alive", "online", qos=1, retain=True)
 
     def on_message(self, client, userdata, msg):
         data = str(msg.payload.decode("utf-8"))
         data = data.split("|")
-        "datetime|mic|text"
         if data:
             print(f"{data[0]} {data[1]} >>> {data[2]}")
             print(self.model_recognition(data), "\n")

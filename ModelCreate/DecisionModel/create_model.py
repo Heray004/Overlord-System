@@ -18,5 +18,5 @@ model_pipeline.fit(X, y)
 
 # Сохранение модели
 import pickle
-with open("Overlord_model_v0.1.pkl", "wb") as model_file:
+with open("../../OverLordServer/Overlord_model_v0.1.pkl", "wb") as model_file:
     pickle.dump(model_pipeline, model_file)
