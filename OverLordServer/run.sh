@@ -5,4 +5,4 @@ export MQTT_USER=$(bashio::services mqtt "username")
 export MQTT_PASS=$(bashio::services mqtt "password")
 
 cd /app
-exec /venv/bin/python /app/Overlord.py
+exec /venv/bin/python Overlord.py
