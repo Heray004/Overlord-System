@@ -1,6 +1,6 @@
 FROM ghcr.io/home-assistant/base:latest
 
-RUN apk add --no-cache python3 py3-pip py3-numpy
+RUN apk add --no-cache python3 py3-pip py3-numpy py3-scipy py3-scikit-learn
 
 COPY requirements.txt /app/requirements.txt
 RUN python3 -m venv --system-site-packages /venv \
