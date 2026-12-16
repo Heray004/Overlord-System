@@ -12,7 +12,7 @@ class Overlord(Recognition):
         self.OverLordServer.on_message = self.on_message
         self.OverLordServer.will_set("Overlord/alive", "offline", qos=1, retain=True)
         self.OverLordServer.connect(broker, 1883, 60)
-        super().__init__(**kwargs, OverLordServer=self.OverLordServer)
+        super().__init__(**kwargs)
         self.last_id = 0
         print("Overlord System готов к работе")
         try:
